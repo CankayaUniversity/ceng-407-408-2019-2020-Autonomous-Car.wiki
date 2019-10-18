@@ -6,7 +6,18 @@ You can read all the documentation and follow the preparation process of our pro
 ## **About The Project**
 ***
 
-We developed this project within the scope of the CENG-407 Senior Project Course taken in the 2019 Fall Semester taught,Çankaya University Computer Engineering Department.  
+We developed this project within the scope of the CENG-407 Senior Project Course taken in the 2019 Fall Semester taught,Çankaya University Computer Engineering Department. 
+
+<h3>Team Members</h3>
+
+**Uğur Burak Yavuz**<br>
+c@student.cankaya.edu.tr
+
+**Zehra Kasap**<br>
+c1611678@student.cankaya.edu.tr
+
+**Büşra Nur Bahadır**<br>
+c1511006@student.cankaya.edu.tr 
 
 ## **What is Autonomous Car?**
 ***
