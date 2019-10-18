@@ -28,12 +28,39 @@ Little is known about Google Car, which is small and yet in testing. It is not y
 **Tesla**
 Tesla is the first brand that comes to mind when it comes to electric cars, and it is now considered the best brand in autonomous driving.
 
-# Team Members
+## What is our scope of the project?
+***
 
-**Zehra Kasap**
+When an emergency vehicle approaches, all other traffic must stop or move to the right side to allow the emergency vehicles pass through. But autonomous cars don’t have sensors to recognize emergency vehicles. On this project we are aiming to solve this problem with audio and light sensors. Firstly, our cars will check all lines if one right side is available it will start driving from there to be able to balance the traffic on the all lines. With audio sensor we will recognise sirens and with light sensor we will check that vehicle is behind of the car, not on the opposite side of the road, with Doppler effect after emergency vehicle become distant the car could back to one’s line.
 
-[c1611678@student.cankaya.edu.tr](c1611678@student.cankaya.edu.tr)
+Autonomous cars can be effective on recording video of the roads for security. Police Force can use these records to detect traffic rule violations. Military Force can use for delivering Humanitarian Aids to war zones and collecting informations with records.
 
-**Büşra Nur Bahadır**
+## Which Technologies we will use?
+***
 
-[c1511006@student.cankaya.edu.tr](c1511006@student.cankaya.edu.tr)
+We will use:
+
+* AI
+* Machine Learning
+* Image Processing,
+* Video Coding 
+
+
+
+**_Tools:_**
+* Python
+* C++
+* MatLab
+* ?????????????? Drive Simulator.
+_We will train with scenarios and test with simulator which are more functional and manageable than trying it in real life._
+
+**_Libraries:_**
+* SpeechRecognition
+* TensorFlow
+
+
+**_Methods and Algorithms:_**
+* Reinforcement Learning
+* Road Recognition
+* Voice Recognition
+* YOLO
