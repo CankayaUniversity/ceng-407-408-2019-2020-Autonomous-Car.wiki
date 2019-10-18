@@ -8,16 +8,24 @@ You can read all the documentation and follow the preparation process of our pro
 
 We developed this project within the scope of the CENG-407 Senior Project Course taken in the 2019 Fall Semester taught,Çankaya University Computer Engineering Department. 
 
-<h3>Team Members</h3>
+## Team Members <br />
 
-**Uğur Burak Yavuz**<br>
-c@student.cankaya.edu.tr
+**Büşra Nur Bahadır**<br>
+c1511006@student.cankaya.edu.tr 
 
 **Zehra Kasap**<br>
 c1611678@student.cankaya.edu.tr
 
-**Büşra Nur Bahadır**<br>
-c1511006@student.cankaya.edu.tr 
+**Uğur Burak Yavuz**<br>
+c1611696@student.cankaya.edu.tr
+
+***
+**Advisor** <br>
+[Dr. Instructor Roya CHOUPANI](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorRoyaCHOUPANI.html)
+
+**Co-Advisor** <br>
+[Dr. Instructor Gül TOKDEMİR](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorG%C3%BClTOKDEM%C4%B0R.html)
+***
 
 ## **What is Autonomous Car?**
 ***
