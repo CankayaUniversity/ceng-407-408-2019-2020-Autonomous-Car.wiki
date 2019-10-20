@@ -278,8 +278,9 @@ This literature review was aiming look deeper into the Self Driving Car algorith
 1. The type and quality of sensor depends on the size and purpose of the vehicle.
 
 # 5.REFERENCES
-Figure : https://www.bmw.com/en/automotive-life/autonomous-driving.html<br>
-Figure : https://files.slack.com/files-pri/TNKSQ74D7-FP83AMEJX/4_w6fbpj.jpg<br>
+Figure 1 : https://medium.com/deep-learning-turkiye/otonom-araclardaki-derin-ogrenme-mantigi-nasil-calisir-9f0fb59ba0a5
+Figure 2 : https://files.slack.com/files-pri/TNKSQ74D7-FP83AMEJX/4_w6fbpj.jpg<br>
+Figure 3 : https://www.bmw.com/en/automotive-life/autonomous-driving.html<br>
 [1]https://dergipark.org.tr/tr/download/article-file/614340<br>
 [2]https://www.researchgate.net/publication/331866114_ALGORITHMS_APPLIED_IN_AUTONOMOUS_VEHICLE_SYSTEMS
 [3]https://www.businessinsider.com/google-car-project-history-2018-8
