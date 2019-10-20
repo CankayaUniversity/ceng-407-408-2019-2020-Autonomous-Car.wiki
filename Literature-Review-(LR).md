@@ -1,7 +1,67 @@
-# 1.ABSTRACT
+# ABSTRACT
 In recent years, autonomous vehicles which are capable of travelling without human intervention are the last point reached in the light of intelligent systems and can perform almost all tasks successfully in controlled environments. Road and traffic situation in autonomous vehicles are modelled with the help of communication systems and sensors, then the motion of the vehicle is designed by implementing various techniques and algorithms[1]. Autonomous vehicles are equipped with cameras, sensors and communication systems that enable them to produce enormous amounts of data. In this way, a lot of data will be produced to help the vehicle see, hear, and think while driving. According to Gartner, by 2020, 250 million cars will connect with each other and the surrounding infrastructure through various communication systems.<br><br>
 So, while all these developments are happening, what do we aim in this project?<br>
 The self-driving car project has been around for a long time. It's constantly evolving. The characteristics of these vehicles are track tracking system, steering control, cruise control, speed changing compared to other vehicles, braking when pedestrian crossing, automatic parking, gps usage, obeying traffic rules. In our project, apart from these features, we thought of using the transition priority feature to the vehicles. When the vehicle is moving on the road, it will have the feature of passing through the other lane when there are vehicles with priority of passing behind (ambulance, fire department, police, etc.).
+# 1. INTODUCTION
+The most remarkable vehicle technology in today's technology is undoubtedly autonomous vehicles. This technology, which will direct the future, is actively developing and being used in the world, albeit limited. In this part of our article we will give brief information about autonomous vehicle technology.
+Autonomous vehicles are automobiles that can move without any intervention by detecting the road, traffic flow and surrounding objects without the need of a driver thanks to the control system they have. These vehicles can detect objects around them by using technologies and techniques such as radar, lidar, GPS, odometry, computer vision.
+The autopilot drive of autonomous vehicles starts briefly with the ultrasonic sensors on its wheels detecting the positions of vehicles that are braking or parked, and data from a wide range of sensors are analyzed with a central computer system, and events such as steering control, braking and acceleration are performed. This event can only be described as a beginning. With the technology becoming cheaper, the future of driverless vehicles becomes increasingly realizable.Though still in its infancy, self-driving technology is becoming increasingly common and could radically transform our transportation system (and by extension, our economy and society).
+
+With the increase in competition among firms in the automotive sector and the increase in the number of traffic accidents caused by driver error, investment in this field has increased and artificial intelligence has entered this field. Samples of autonomous vehicles are slowly released into traffic, and sales are scheduled to begin in 2020. Some examples:<br><br>
+**Pegasus**<br>
+NVidia announced that it is possible to drive a level 5 autonomous vehicle with the driverless car system introduced as “Pegasus”. Being an expert in software makes the company stand out.<br>
+**Google car**<br>
+Little is known about Google Car, which is small and yet in testing. It is not yet known when it will be available or how much it will cost. The clearest information about the vehicle is that it is completely autonomous. It is said to be integrated with the Google Maps application that works better than most navigation systems.<br>
+**Tesla**<br>
+Tesla is the first brand that comes to mind when it comes to electric cars, and it is now considered the best brand in autonomous driving.
+# 2.HISTORY OF AUTONOMOUS VEHİCLES 
+Autonomous vehicles have made many improvements to date, thanks to technological advances in both hardware and software.<br><br>
+**Initial initiatives for control automation**<br><br>
+**1925,** Francis Houdina unveiled the radio-controlled vehicle for the first time.<br>
+**1926,** The first attempt to automate vehicle control, Chandler introduced a radio-controlled vehicle by an operator sitting in another vehicle after the unmanned vehicle. This was not an important step, but it was the first time a car went on its own.<br>
+**1939,** General Motors introduced the idea of autonomous vehicle design for the first time at the "FUTURAMA" exhibition at the New York World's Fair.<br>
+**1950,** some tests and advances were seen during these years, but technology was not ready for these changes.<br>
+**1956,** The General Mobile Firebird II is equipped with receivers for detector circuits embedded in roadways.<br>
+**1979,** Stanford Cart, using the image processing algorithm "The Cart's Vision Algorithm", was able to move indoors without human intervention. This algorithm was inspired by the Blocks World planning method and consisted of reducing the image to the edges, but proved unsuitable for outdoor use with many complex shapes and colors. However, the 1960 Block World method is one of the best known methods in artificial intelligence planning and environmental recognition.<br><br>
+**The First Autonomous Vehicle**<br><br>
+**1995,** the VaMP tool was developed. It traveled more than a thousand kilometers without human assistance and was the first autonomous automobile to move in a particular area. He was able to drive a prototype and succeeded. The applied EMS-Vision autonomy system was based on data from bifocal camera systems mounted on biaxial platforms. The reason for these cameras is determined by high speed driving, observation of potential obstacles at larger and smaller distances, terrain unevenness and interpretation ability.
+* road network map; 
+* static objects on the map that were used as landmarks (waypoints); 
+* statistical data (e.g. traffic lane width). <br>
+ 
+Acquiring dynamic knowledge, which is used to collect data from the environment while driving, used HTC (Homogeneous Coordinate Transformation) algorithm with location and markings of objects. This algorithm enabled the creation of a virtual structure of the objects. This system had the authority to protect important objects, vehicle steering and decision making. The algorithm had priority in making decisions when the center was a problem. Specialized modules included in EMS-Vision:
+* **Road  Recognition**  -  the  algorithm  not  only  recognized  the  way,  but created  its model  from  linked  segments  and  on  this  basis  determined  the  position  of  the vehicle; 
+* **Attention control** – Responsible for communication. It is about object tracking that performs jump maneuvers. It consists of a biaxial rotary head; 
+* **Navigation** - the module calculated several routes to the destination along with the start  and  end time  of the  travel, the  length of  the  route  and the  estimated travel ability  (planning  phase).  The  calculation  results  were  sent  to  the  central  unit, which decided on the route selection. The selected route was added to the task list in  the  mission plan.  The mission  plan included  tasks such  as the  selected route, tracking objects (road, landmarks) and other. It was possible to change the original mission plan during the mission, for example when an expected intersection could not be found; 
+* **Vehicle Control (steering)** - the module was responsible for analyzing information coming  from  decision-making  units  and  performing  algorithms  for  feedback control,  feedforward  control  and  transitional  rules.  The  module  evaluated  the resulting sets  of equations, calculated  the corrective  variables and  controlled the actuators.<br>
+
+**DARPA Grand Challenge**<br><br>
+**2004,** The US Military announced the DARPA Grand Challenge. It was thought to help promote innovation in the filed of autonomous vehicles. Since it has been shown as a way to encourage Technology to advance, a few more competitions were held in the following years.<br><br>
+**DARPA Urban Grand Challenge**<br><br>
+ **2007,** a competition was held in Victorville, California with the participation of 53 teams. Six teams were able to complete the course. The winner of the competition, the Tartan Racing team, allowed navigation in traffic. The Boss tool (Chevrolet Tahoe with hardware and software) used perceptual, planning and behavioral software to understand traffic conditions and decide on the way to the destination. The vehicle was equipped with various lasers, cameras and radars that allowed the planning of the route taking into account static and dynamic obstacles (moving objects). It is collected with algorithms used to find and recognize environmental information, lanes, parking limits, waypoints and more. In addition, algorithms have been applied to determine the dangerous behavior of other drives. The most important features of the technology developed by the Tartan Racing team are:
+* driving in accordance  with  the road  traffic rules (taking into account  the  priority 
+rules of crossing intersections); 
+* detection and tracking other vehicles over long distances; 
+* finding parking spaces and parking itself; 
+* maintaining safe distance to followed vehicles; 
+* reacting to non-standard events (e.g. traffic jams)<br><br>
+**2009,** WAYMO began as the GOOGLE Self-Driving Car Project.<br>
+**2015,** TESLA realeases its Autopilot software update.<br><br>
+**The First Autonomous Vehicle Approved For Road Traffic**<br><br>
+Tesla launched the S model with software called Autopilot Firmware which offered the second level of automation. The description of the Automation levels according to SAE International (previously SAE- Society Of Automotive Engineers) is presented in table.<br>
+**Level 0 :** No Automation Complete Lack Of Automation : All decisions and actions are taken by the driver.<br>
+**Level 1 :** Driver Assistance : Driver assistance systmes, for example in accelerating/ decelerating, based on external information. This level requirements are met and Lane Keeping Assistance (LKA).<br>
+**Level 2 : Partial Automation The Systems Of Level :** are assumed autonomous, but the driver must monitor the environment continuously.<br>
+**Level 3 : Conditional Automation :** The vehicle is driven by automatic systems, but the driver is obliged to react when users considers the decision of the automatic system to be incorrect.<br>
+**Level 4 : High Automation :** The vehicle is driven by automatic systems even when the driver does not respond appropriately in a dubious situation.<br>
+**Level 5 : Full Automation :** Full autonomy. The vehicle is able to perform all driving tasks under any conditions. The driver may still be able to control the vehicle. <br>
+
+The S model was not a car but then the version allowed autonomous driving along the road, changed lanes and allowed parking on demand. At the time, a few other manufacturers that offer automation in their automobiles: Ford (lane retention aid, automatic parallel parking, accident avoidance), Mercedes, Audi and Nissan.<br>
+**2016,** Google’s Self Driving Car has its first accident. The first fatal accident in the field of autonomous vehicles took place on May 7, 2016 when a Tesla Model S in Williston, Florida, was in autopilot mode. The driver did not survive the accident.According to the accident report, the tractor turns left at an intersection on an uncontrolled access road in front of Tesla, and Tesla fails to apply the brakes and the collision occurs in this way.<br>
+**2017,** General Mobile plans to include autonomous controls in the Bolt and Super Cruise in the Cadillac CT6. Volvo Plants to launch 100 Self-Driving vehicles to customers.
+
+Finally, We know that autonomous vehicles will become much better in the future. With the evolving sensors and algorithms it is certain that driverless vehicles will become much safer.
+This is a summary of the history of autonomous vehicles from past to present. Different companies are joining the sector day by day and some software is aimed to be open source and contribute to the sector.[2],[3]
 
 # 3.SOLUTIONS AND ALGORITHMS
 This part of the report will include basic algorithms of digital image processing, decision algorithms and information storage which are used in autonomous vehicle systems. 
@@ -203,3 +263,10 @@ Autonomous vehicles still can’t beat the human driving and it will absolutely 
 This literature review was aiming look deeper into the Self Driving Car algorithms and systems, so it does not provide a list of best algorithms for Self-Driving Cars. Because performance of the algorithms depends on:<br></br>
 1. The computing power of the device that affects the speed at which the algorithm executes.
 1. The type and quality of sensor depends on the size and purpose of the vehicle.
+
+# 5.REFERENCES
+Figure : https://www.bmw.com/en/automotive-life/autonomous-driving.html<br>
+Figure : https://files.slack.com/files-pri/TNKSQ74D7-FP83AMEJX/4_w6fbpj.jpg<br>
+[1]https://dergipark.org.tr/tr/download/article-file/614340<br>
+[2]https://www.researchgate.net/publication/331866114_ALGORITHMS_APPLIED_IN_AUTONOMOUS_VEHICLE_SYSTEMS
+[3]https://www.businessinsider.com/google-car-project-history-2018-8
