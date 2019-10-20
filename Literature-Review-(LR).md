@@ -6,6 +6,10 @@ The self-driving car project has been around for a long time. It's constantly ev
 The most remarkable vehicle technology in today's technology is undoubtedly autonomous vehicles. This technology, which will direct the future, is actively developing and being used in the world, albeit limited. In this part of our article we will give brief information about autonomous vehicle technology.
 Autonomous vehicles are automobiles that can move without any intervention by detecting the road, traffic flow and surrounding objects without the need of a driver thanks to the control system they have. These vehicles can detect objects around them by using technologies and techniques such as radar, lidar, GPS, odometry, computer vision.
 The autopilot drive of autonomous vehicles starts briefly with the ultrasonic sensors on its wheels detecting the positions of vehicles that are braking or parked, and data from a wide range of sensors are analyzed with a central computer system, and events such as steering control, braking and acceleration are performed. This event can only be described as a beginning. With the technology becoming cheaper, the future of driverless vehicles becomes increasingly realizable.Though still in its infancy, self-driving technology is becoming increasingly common and could radically transform our transportation system (and by extension, our economy and society).
+<p align="center">
+  <img width="500" height="300" src="https://user-images.githubusercontent.com/48219924/67163565-335f8080-f379-11e9-8150-df5a5edc11d4.png"><br>
+Figure 1
+</p>
 
 With the increase in competition among firms in the automotive sector and the increase in the number of traffic accidents caused by driver error, investment in this field has increased and artificial intelligence has entered this field. Samples of autonomous vehicles are slowly released into traffic, and sales are scheduled to begin in 2020. Some examples:<br><br>
 **Pegasus**<br>
@@ -16,6 +20,10 @@ Little is known about Google Car, which is small and yet in testing. It is not y
 Tesla is the first brand that comes to mind when it comes to electric cars, and it is now considered the best brand in autonomous driving.
 # 2.HISTORY OF AUTONOMOUS VEHİCLES 
 Autonomous vehicles have made many improvements to date, thanks to technological advances in both hardware and software.<br><br>
+<p align="center">
+  <img width="300" height="500" src="https://user-images.githubusercontent.com/48219924/67163471-0b235200-f378-11e9-9b19-cf3b22a74129.png"><br>
+Figure 2
+</p>
 **Initial initiatives for control automation**<br><br>
 **1925,** Francis Houdina unveiled the radio-controlled vehicle for the first time.<br>
 **1926,** The first attempt to automate vehicle control, Chandler introduced a radio-controlled vehicle by an operator sitting in another vehicle after the unmanned vehicle. This was not an important step, but it was the first time a car went on its own.<br>
@@ -55,6 +63,11 @@ Tesla launched the S model with software called Autopilot Firmware which offered
 **Level 3 : Conditional Automation :** The vehicle is driven by automatic systems, but the driver is obliged to react when users considers the decision of the automatic system to be incorrect.<br>
 **Level 4 : High Automation :** The vehicle is driven by automatic systems even when the driver does not respond appropriately in a dubious situation.<br>
 **Level 5 : Full Automation :** Full autonomy. The vehicle is able to perform all driving tasks under any conditions. The driver may still be able to control the vehicle. <br>
+<p align="center">
+  <img width="500" height="300" src="https://user-images.githubusercontent.com/48219924/67163526-c350fa80-f378-11e9-8586-0d652f74ee9f.png"><br>
+Figure 3
+</p>
+
 
 The S model was not a car but then the version allowed autonomous driving along the road, changed lanes and allowed parking on demand. At the time, a few other manufacturers that offer automation in their automobiles: Ford (lane retention aid, automatic parallel parking, accident avoidance), Mercedes, Audi and Nissan.<br>
 **2016,** Google’s Self Driving Car has its first accident. The first fatal accident in the field of autonomous vehicles took place on May 7, 2016 when a Tesla Model S in Williston, Florida, was in autopilot mode. The driver did not survive the accident.According to the accident report, the tractor turns left at an intersection on an uncontrolled access road in front of Tesla, and Tesla fails to apply the brakes and the collision occurs in this way.<br>
