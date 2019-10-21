@@ -90,7 +90,7 @@ rules of crossing intersections);
 * detection and tracking other vehicles over long distances; 
 * finding parking spaces and parking itself; 
 * maintaining safe distance to followed vehicles; 
-* reacting to non-standard events (e.g. traffic jams)<br></br>
+* reacting to non-standard events (e.g. traffic jams)<br><br>
 **2009,** WAYMO began as the GOOGLE Self-Driving Car Project.<br></br>
 **2015,** TESLA releases its Autopilot software update.
 <br></br>
