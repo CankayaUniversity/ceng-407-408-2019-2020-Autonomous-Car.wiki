@@ -34,12 +34,12 @@ In recent years, autonomous vehicles which are capable of travelling without hum
 Autonomous vehicles are equipped with cameras, sensors and communication systems that enable them to produce enormous amounts of data. In this way, a lot of data will be produced to help the vehicle see, hear, and think while driving. According to Gartner, by 2020, 250 million cars will connect with each other and the surrounding infrastructure through various communication systems.<br></br>
 
 So, while all these developments are happening, what do we aim in this project?<br></br>
-The self-driving car project has been around for a long time. It's constantly evolving. The characteristics of these vehicles are track tracking system, steering control, cruise control, speed changing compared to other vehicles, braking when pedestrian crossing, automatic parking, gps usage, obeying traffic rules. In our project, apart from these features, we thought of using the transition priority feature to the vehicles. When the vehicle is moving on the road, it will have the feature of passing through the other lane when there are vehicles with priority of passing behind (ambulance, fire department, police, etc.).
+In our project, apart from these features, we thought of using the transition priority feature to the vehicles. When the vehicle is moving on the road, it will have the feature of passing through the other lane when there are vehicles with priority of passing behind (ambulance, fire department, police, etc.).
 # 1. Introduction <br></br>
 ***
 The most remarkable vehicle technology in today's technology is undoubtedly autonomous vehicles. This technology, which will direct the future, is actively developing and being used in the world, albeit limited. In this part of our article we will give brief information about autonomous vehicle technology.<br></br>
-Autonomous vehicles are automobiles that can move without any intervention by detecting the road, traffic flow and surrounding objects without the need of a driver thanks to the control system they have. These vehicles can detect objects around them by using technologies and techniques such as radar, lidar, GPS, odometry, computer vision.<br></br>
-The autopilot drive of autonomous vehicles starts briefly with the ultrasonic sensors on its wheels detecting the positions of vehicles that are braking or parked, and data from a wide range of sensors are analysed with a central computer system, and events such as steering control, braking and acceleration are performed. This event can only be described as a beginning. With the technology becoming cheaper, the future of driverless vehicles becomes increasingly realizable. Though still in its infancy, self-driving technology is becoming increasingly common and could radically transform our transportation system (and by extension, our economy and society).<br></br>
+Autonomous vehicles are automobiles that can move without any intervention by detecting the road, traffic flow and surrounding objects without the need of a driver thanks to the control system they have. These vehicles can detect objects around them by using technologies and techniques such as RADAR, LIDAR, GPS, Odometry, Computer Vision.<br></br>
+The autopilot drive of autonomous vehicles starts briefly with the ultrasonic sensors on its wheels detecting the positions of vehicles that are braking or parked, and data from a wide range of sensors are analyzed with a central computer system, and events such as steering control, braking and acceleration are performed. This event can only be described as a beginning. With the technology becoming cheaper, the future of driverless vehicles becomes increasingly realizable. Though still in its infancy, self-driving technology is becoming increasingly common and could radically transform our transportation system (and by extension, our economy and society).<br></br>
 
 <p align="center">
   <img width="500" height="300" src="https://user-images.githubusercontent.com/48219924/67163565-335f8080-f379-11e9-8150-df5a5edc11d4.png"><br>
@@ -64,7 +64,7 @@ Autonomous vehicles have made many improvements to date, thanks to technological
 
 ## 2.1. Initial Initiatives for Control Automation <br><br>
 **1925,** Francis Houdina unveiled the radio-controlled vehicle for the first time.<br>
-**1926,** The first attempt to automate vehicle control, Chandler introduced a radio-controlled vehicle by an operator sitting in another vehicle after the unmanned vehicle. This was not an important step, but it was the first time a car went on its own.<br></br>
+**1926,** The first attempt to automate vehicle control, Chandler introduced a radio-controlled vehicle by an operator sitting in another vehicle after the unmanned vehicle. This was not an important step, but it was the first time a car went on its own[2].<br></br>
 **1939,** General Motors introduced the idea of autonomous vehicle design for the first time at the "FUTURAMA" exhibition at the New York World's Fair.<br></br>
 **1950,** some tests and advances were seen during these years, but technology was not ready for these changes.<br></br>
 **1956,** The General Mobile Firebird II is equipped with receivers for detector circuits embedded in roadways.<br></br>
@@ -73,13 +73,13 @@ Autonomous vehicles have made many improvements to date, thanks to technological
 **1995,** the VaMP tool was developed. It travelled more than a thousand kilometres  without human assistance and was the first autonomous automobile to move in a particular area. He was able to drive a prototype and succeeded. The applied EMS-Vision autonomy system was based on data from bifocal camera systems mounted on biaxial platforms. The reason for these cameras is determined by high speed driving, observation of potential obstacles at larger and smaller distances, terrain unevenness and interpretation ability.
 * road network map; 
 * static objects on the map that were used as landmarks (waypoints); 
-* statistical data (e.g. traffic lane width). <br></br>
+* statistical data (e.g. traffic lane width)[3]. <br></br>
  
 Acquiring dynamic knowledge, which is used to collect data from the environment while driving, used HTC (Homogeneous Coordinate Transformation) algorithm with location and markings of objects. This algorithm enabled the creation of a virtual structure of the objects. This system had the authority to protect important objects, vehicle steering and decision making. The algorithm had priority in making decisions when the center was a problem. Specialized modules included in EMS-Vision: <br></br>
 * **Road  Recognition**  -  the  algorithm  not  only  recognized  the  way,  but created  its model  from  linked  segments  and  on  this  basis  determined  the  position  of  the vehicle; <br></br><br></br>
 * **Attention control** – Responsible for communication. It is about object tracking that performs jump maneuvers. It consists of a biaxial rotary head; <br></br><br></br> 
 * **Navigation** - the module calculated several routes to the destination along with the start  and  end time  of the  travel, the  length of  the  route  and the  estimated travel ability  (planning  phase).  The  calculation  results  were  sent  to  the  central  unit, which decided on the route selection. The selected route was added to the task list in  the  mission plan.  The mission  plan included  tasks such  as the  selected route, tracking objects (road, landmarks) and other. It was possible to change the original mission plan during the mission, for example when an expected intersection could not be found; <br></br><br></br>
-* **Vehicle Control (steering)** - the module was responsible for analysing information coming  from  decision-making  units  and  performing  algorithms  for  feedback control,  feedforward  control  and  transitional  rules.  The  module  evaluated  the resulting sets  of equations, calculated  the corrective  variables and  controlled the actuators.<br></br><br></br>
+* **Vehicle Control (steering)** - the module was responsible for analysing information coming  from  decision-making  units  and  performing  algorithms  for  feedback control,  feedforward  control  and  transitional  rules.  The  module  evaluated  the resulting sets  of equations, calculated  the corrective  variables and  controlled the actuators[4].<br></br><br></br>
 
 ## 2.3. DARPA Grand Challenge <br></br>
 **2004,** The US Military announced the DARPA Grand Challenge. It was thought to help promote innovation in the field of autonomous vehicles. Since it has been shown as a way to encourage Technology to advance, a few more competitions were held in the following years.<br></br>
@@ -90,7 +90,7 @@ rules of crossing intersections);
 * detection and tracking other vehicles over long distances; 
 * finding parking spaces and parking itself; 
 * maintaining safe distance to followed vehicles; 
-* reacting to non-standard events (e.g. traffic jams)<br><br>
+* reacting to non-standard events (e.g. traffic jams)[5]<br><br>
 **2009,** WAYMO began as the GOOGLE Self-Driving Car Project.<br></br>
 **2015,** TESLA releases its Autopilot software update.
 <br></br>
@@ -105,11 +105,11 @@ Figure 2 </br>
 </p>
 
 
-The S model was not a car but then the version allowed autonomous driving along the road, changed lanes and allowed parking on demand. At the time, a few other manufacturers that offer automation in their automobiles: Ford (lane retention aid, automatic parallel parking, accident avoidance), Mercedes, Audi and Nissan.<br></br>
+The S model was not exactly an autonomous car, but then the version allowed autonomous driving along the road, changed lanes and allowed parking on demand. At the time, a few other manufacturers that offer automation in their automobiles: Ford (lane retention aid, automatic parallel parking, accident avoidance), Mercedes, Audi and Nissan[6].<br></br>
 **2016,** Google’s Self Driving Car has its first accident. The first fatal accident in the field of autonomous vehicles took place on May 7, 2016 when a Tesla Model S in Williston, Florida, was in autopilot mode. The driver did not survive the accident. According to the accident report, the tractor turns left at an intersection on an uncontrolled access road in front of Tesla, and Tesla fails to apply the brakes and the collision occurs in this way.<br></br>
 **2017,** General Mobile plans to include autonomous controls in the Bolt and Super Cruise in the Cadillac CT6. Volvo Plants to launch 100 Self-Driving vehicles to customers.<br></br>
 
-This is a summary of the history of autonomous vehicles from past to present. Different companies are joining the sector day by day and some software is aimed to be open source and contribute to the sector.[2],[3]<br></br>
+This is a summary of the history of autonomous vehicles from past to present. Different companies are joining the sector day by day and some software is aimed to be open source and contribute to the sector.<br></br>
 
 # 3.Solutions and Algorithms
 This part of the report will include basic algorithms of digital image processing, decision algorithms and information storage which are used in autonomous vehicle systems. 
@@ -118,7 +118,7 @@ Developing a fully autonomous vehicle software requires a lot of knowledge and v
 ## 3.1. Camera Image for Environment Recognition
 ***
 
-Cameras are used for recognition of traffic lanes, identification of objects and image-based environment mapping. In addition to cameras, radar sensors (insensitive to weather, dust and pollution) and more expensive laser sensors - lidars are used [4].
+Cameras are used for recognition of traffic lanes, identification of objects and image-based environment mapping. In addition to cameras, radar sensors (insensitive to weather, dust and pollution) and more expensive laser sensors - lidars are used [7].
 
 ### 3.1.1. Road (Traffic lane) Recognition <br />
 The lines on the road indicate to the driver where the lane is and as a criterion for determining which direction the vehicle should travel and how the vehicle agent interacts harmoniously on the road. Identifying lanes on the road includes finding lines that are connected at one point. <br>
@@ -127,13 +127,13 @@ The lines on the road indicate to the driver where the lane is and as a criterio
 Figure 3
 </p>
 
-The VP (Vanishing Point) method for finding road in a desert, proposed by C. Rasmussen [5], consists in calculating the dominant orientations in image segments (image resolution 640 x 480 pixels divided into 72 segments), estimating the position of the point of convergence and tracking that point in subsequent image frames. The Rasmussen method, developed to recognize the road in a desert area, today plays an important role in detecting road lanes in an image [6] and forms the basis for more advanced algorithms [7]. 
+The VP (Vanishing Point) method for finding road in a desert, proposed by C. Rasmussen [8], consists in calculating the dominant orientations in image segments (image resolution 640 x 480 pixels divided into 72 segments), estimating the position of the point of convergence and tracking that point in subsequent image frames. The Rasmussen method, developed to recognize the road in a desert area, today plays an important role in detecting road lanes in an image [9] and forms the basis for more advanced algorithms [10]. 
 
 Among of many approaches for lane tracking Hough Transform and Spatial CNN are most popular ones.
 
 **Hough transform** <br>
 <br>
-The Hough transform is a technique which can be used to isolate features of a particular shape within an image. Because it requires that the desired features be specified in some parametric form, the classical Hough transform is most commonly used for the detection of regular curves such as lines, circles, ellipses, etc.[8]
+The Hough transform is a technique which can be used to isolate features of a particular shape within an image. Because it requires that the desired features be specified in some parametric form, the classical Hough transform is most commonly used for the detection of regular curves such as lines, circles, ellipses, etc.[11]
  
 <p align="center">
   <img width="600" height="100" src="https://user-images.githubusercontent.com/48088166/67161583-a6123100-f364-11e9-9ba7-b63bf2d336c1.png"><br>
@@ -147,7 +147,7 @@ Although convolutional neural networks (CNNs) have proven to be effective featur
   <img width="600" height="200" src="https://user-images.githubusercontent.com/48088166/67161641-1de05b80-f365-11e9-8474-15a8e887640a.png"><br>
 Figure 5 </br>
 </p>
-SCNN is relatively new, published on 2018, but have already outperformed the likes of ReNet (RNN), MRFNet (MRF+CNN), much deeper ResNet architectures, and placed first on the TuSimple Benchmark Lane Detection Challenge with 96.53% accuracy[9]. 
+SCNN is relatively new, published on 2018, but have already outperformed the likes of ReNet (RNN), MRFNet (MRF+CNN), much deeper ResNet architectures, and placed first on the TuSimple Benchmark Lane Detection Challenge with 96.53% accuracy[12]. 
 <br><br>
 <p align="center">
   <img width="800" height="200" src="https://user-images.githubusercontent.com/48088166/67161663-4ff1bd80-f365-11e9-8266-6e9a61304885.png"> <br>
@@ -200,11 +200,11 @@ According to the purposes of applications the following two additional modules a
 Some vSLAM Algorithms:
 * EKF-SLAM (EKF - Extended Kalman Filter) 
 * FastSLAM algorithm which uses RBPFs (Rao-Blackwellised Particle Filters) 
-* RGB-D SLAM which utilizes image and image depth (Kinect) [10].
-* ORB-SLAM and ORB-SLAM2 for single images, stereo images (stereoscopic vision) and RGB-D cameras [11]. The algorithm
-  utilizes the ORB (Oriented FAST and Rotated BRIEF) descriptor [12].
-* LSD-SLAM an algorithm that generates depth maps from individual image frames without using landmarks [13]. 
-* L-SLAM – an algorithm that reduces the dimensionality of FastSLAM algorithms [14]. 
+* RGB-D SLAM which utilizes image and image depth (Kinect) [13].
+* ORB-SLAM and ORB-SLAM2 for single images, stereo images (stereoscopic vision) and RGB-D cameras [14]. The algorithm
+  utilizes the ORB (Oriented FAST and Rotated BRIEF) descriptor [15].
+* LSD-SLAM an algorithm that generates depth maps from individual image frames without using landmarks [16]. 
+* L-SLAM – an algorithm that reduces the dimensionality of FastSLAM algorithms [17]. 
 <br></br><br></br>
 ## 3.2. Using Sensors for Environment Recognition
 ***
@@ -223,25 +223,25 @@ SLAM always uses several different sensor types, and the functionality and limit
 The SLAM algorithm can be classified by sensor type: <br></br>
 
 **Radar:**
-* GraphSLAM offline algorithm [15], based on constructing graphs and mapping environmental grid [16].
-* Graph-Based  SLAM  based  on  constructing  graphs  and  finding  node configurations of minimal error [17].
-* Real-Time  Radar  SLAM,  which  utilizes  FastSLAM  and  GraphSLAM, and which is performed within 45 milliseconds (IntelCore i7-3830K) [18]. 
+* GraphSLAM offline algorithm [18], based on constructing graphs and mapping environmental grid [19].
+* Graph-Based  SLAM  based  on  constructing  graphs  and  finding  node configurations of minimal error [20].
+* Real-Time  Radar  SLAM,  which  utilizes  FastSLAM  and  GraphSLAM, and which is performed within 45 milliseconds (IntelCore i7-3830K) [21]. 
 <br></br>
 
 **<p align="left">Lidar:</p>**
 
-* ML-SLAM  (ML  –  Maximum  Likelihood)  based  on  maximum  likelihood estimation [19].
-* Credibilist  SLAM  (or  C-SLAM)  [82]  based  on  TBM  (Transferable  Belief Model) [20]. 
-* ICP-SLAM  [21]  which  utilizes  ICP  (Iteractive  Closest  Point)  method  of registering three-dimensional shapes[22]. 
-* Google's  Cartographer  SLAM,  which  utilizes,  in  addition  to  a  lidar,  IMU (Inertial Measurement Unit) and images from cameras [23], [24].
+* ML-SLAM  (ML  –  Maximum  Likelihood)  based  on  maximum  likelihood estimation [22].
+* Credibilist  SLAM  (or  C-SLAM)  [82]  based  on  TBM  (Transferable  Belief Model) [23]. 
+* ICP-SLAM  [24]  which  utilizes  ICP  (Iteractive  Closest  Point)  method  of registering three-dimensional shapes[25]. 
+* Google's  Cartographer  SLAM,  which  utilizes,  in  addition  to  a  lidar,  IMU (Inertial Measurement Unit) and images from cameras [26], [27].
 
-The LOAM algorithm (Lidar Odometry And Mapping), which consists in using distance measurements made by a biaxial lidar moving in six degrees of freedom, is also used for environment mapping [25].
+The LOAM algorithm (Lidar Odometry And Mapping), which consists in using distance measurements made by a biaxial lidar moving in six degrees of freedom, is also used for environment mapping [28].
 
 ## 3.3 Detection, Classification and Tracking of Moving Objects in a 3D Environment (DATMO)
 ***
 
 For an intelligent vehicle most important step is getting reliable perception of the surrounding environment. This is usually divided into two sub-tasks: simultaneous localization and mapping (SLAM) and transport detection and monitoring objects (DATMO).<br></br>
-The purpose of SLAM is to provide the vehicle with a map consisting of static entities of the environment while DATMO uses that map to detect and track dynamic entities. [26]
+The purpose of SLAM is to provide the vehicle with a map consisting of static entities of the environment while DATMO uses that map to detect and track dynamic entities. [29]
 <br></br>
 
 <p align="center">
@@ -251,7 +251,7 @@ Figure 10 </br>
 
 ## 3.4. Decision Making and Planning <br></br>
 ***
-At the beginning self-driving vehicles were mostly semi-autonomous because their designed functions were typically limited to lane tracking, adaptive cruise control and a few other basic functions. A wider range of features were demonstrated in the 2007 DARPA Urban Challenge (DUC) [27]. Although the performance of self-driving vehicles was still far below the level of human drivers, this event shows the applicability of autonomous driving in urban environments and presents significant research challenges for autonomous driving.
+At the beginning self-driving vehicles were mostly semi-autonomous because their designed functions were typically limited to lane tracking, adaptive cruise control and a few other basic functions. A wider range of features were demonstrated in the 2007 DARPA Urban Challenge (DUC) [30]. Although the performance of self-driving vehicles was still far below the level of human drivers, this event shows the applicability of autonomous driving in urban environments and presents significant research challenges for autonomous driving.
 <br></br>
 ### 3.4.1. DDM (Driving Decision Making)<br></br>
 
@@ -265,12 +265,12 @@ Figure 11 </br>
 
 methods for decision making:
 <br></br>
-* Decision trees [28],[29] and diagrams [30].
-* Partially Observable Markov Decision Processes (POMPD)[31].
+* Decision trees [31],[32] and diagrams [33].
+* Partially Observable Markov Decision Processes (POMPD)[34].
 * Machine learning: <br></br>
-  * Support Vector Machine  Regression  (SVR) with  Particle Swarm Optimization (PSO)[32].
-  * Markov Decision Processes (MPD) with Reinforcement Learning (RL)[33].
-  * Deep Reinforcement Learning (DRL)[34].  
+  * Support Vector Machine  Regression  (SVR) with  Particle Swarm Optimization (PSO)[35].
+  * Markov Decision Processes (MPD) with Reinforcement Learning (RL)[36].
+  * Deep Reinforcement Learning (DRL)[37].  
 <br></br>
 ### 3.4.2 Mission Planning (Route planning) <br></br>
 The route that the autonomous vehicle takes is called the route it plans. In order to find your own vehicle and determine the route on the map, you first need to apply GPS sensors and geographic location data. Additionally, there are solutions that use maps based on image semantics and 3D lidar data.<br></br>
@@ -314,57 +314,60 @@ This literature review was aiming look deeper into the Self Driving Car algorith
 
 # 5.REFERENCES
 [1] https://dergipark.org.tr/tr/download/article-file/614340<br>
-[2] https://www.researchgate.net/publication/331866114_ALGORITHMS_APPLIED_IN_AUTONOMOUS_VEHICLE_SYSTEMS <br>
+[2] https://www.tekyolbilim.com/otonom-araclarin-tarihcesi/<br>
 [3] https://www.businessinsider.com/google-car-project-history-2018-8 <br>
-[4] Hirz M., Walzel B.: Sensor and object recognition technologies for self-driving cars. Computer-Aided Design and Application. 2018. <br>
-[5] Rasmussen C.: Grouping dominant orientations or Ill-structured road following. International Conference on Computer Vision and Pattern Recognition. IEEE, 2004.  <br>
-[6] Miksik O.: Rapid Vanishing Point Estimation for General Road Detection. <br>
+[4] Gregor R., Lutzeler M., Pellkofer M. Siedersberg K.-H, Dickmanns E. D.: EMS-Vision: A Receptual System for Autonomous Vehicles. Transactions on Intelligent Transportation Systems (3), nr 1. IEEE, 2002.<br>
+[5] Cargegie Mellon University: Tartan Racing Technology. http://www.cs.cmu.edu/~tartanrace/tech.html [Retrieved: 30.08.2018].<br>
+[6] Zhang B.: ELON MUSK: In 2 years your Tesla will be able to drive from New York to LA and find you. 2016. https://finance.yahoo.com/news/elon-musk-two-years-car-202858960.html [Retrieved: 30.08.2018].<br> 
+[7] Hirz M., Walzel B.: Sensor and object recognition technologies for self-driving cars. Computer-Aided Design and Application. 2018. <br>
+[8] Rasmussen C.: Grouping dominant orientations or Ill-structured road following. International Conference on Computer Vision and Pattern Recognition. IEEE, 2004.  <br>
+[9] Miksik O.: Rapid Vanishing Point Estimation for General Road Detection. <br>
 Proceedings – IEEE International Conference on Robotics and Automation. IEEE, 
 2012. <br>
-[7] Moon Y. Y., Geem Z. W., Han G. T.: Vanishing point detection for self-driving car 
+[10] Moon Y. Y., Geem Z. W., Han G. T.: Vanishing point detection for self-driving car 
 using harmony search algorithms. Swarm and Evolutionary Computation. 2018. <br>
-[8] http://homepages.inf.ed.ac.uk/rbf/HIPR2/hough.html <br>
-[9] https://towardsdatascience.com/tutorial-build-a-lane-detector-679fd8953132 <br>
-[10] Ebdres F., Hess J., Engelhard N.: An evaluation of the RGB-D SLAM system.
+[11] http://homepages.inf.ed.ac.uk/rbf/HIPR2/hough.html <br>
+[12] https://towardsdatascience.com/tutorial-build-a-lane-detector-679fd8953132 <br>
+[13] Ebdres F., Hess J., Engelhard N.: An evaluation of the RGB-D SLAM system.
 International Conference on Robotics and Automation. IEEE, 2012. <br>
-[11] Mur-Artal E., Tardos J.D.: ORB-SLAM2: an Open-Source SLAM System for Monocular, Stereo and RGB-D Cameras. Transactions on Robotics PP (99). IEEE, 2016 <br>
-[12] Rublee E., Rabaud V., Konolige K., Bradski G.: ORB: an efficient alternative to SIFT 
+[14] Mur-Artal E., Tardos J.D.: ORB-SLAM2: an Open-Source SLAM System for Monocular, Stereo and RGB-D Cameras. Transactions on Robotics PP (99). IEEE, 2016 <br>
+[15] Rublee E., Rabaud V., Konolige K., Bradski G.: ORB: an efficient alternative to SIFT 
 or SURF. http://www.willowgarage.com/sites/default/files/orb_final.pdf <br>
-[13] Engel J., Shöps T., Cremers D.: LSD-SLAM: Large-Scale Direct Monocular SLAM. 
+[16] Engel J., Shöps T., Cremers D.: LSD-SLAM: Large-Scale Direct Monocular SLAM. 
 Computer Vision. ECCV, 2014.  <br>
-[14] Petridis V., Zikos N.: L-SLAM: „Reduced dimensionality FastSLAM algorithms. The 
+[17] Petridis V., Zikos N.: L-SLAM: „Reduced dimensionality FastSLAM algorithms. The 
 2010 International Joint Conference on Neutral Networks (IJCNN). 2010.  <br>
-[15] Thrun S., Montemerlo M.: The GraphSLAM Algorithm with Applications to Large-Scale Mapping of Urban Structures. The International Journal of Robotics Research. 2006. <br>
-[16] Colleens T., Colleens J. J., Ryan C.: Occupancy grid mapping: An empirical 
+[18] Thrun S., Montemerlo M.: The GraphSLAM Algorithm with Applications to Large-Scale Mapping of Urban Structures. The International Journal of Robotics Research. 2006. <br>
+[19] Colleens T., Colleens J. J., Ryan C.: Occupancy grid mapping: An empirical 
 evaluation. Control & Automation. IEEE, 2007. <br>
-[17] Shuster F., Keller C., Rapp M. Haueis M.: Curio C.: Landmark based radar slam using graph optimization. Intelligent Transportation Systems (ITSC). IEEE, 2016 <br>
-[18] Shuster F., Keller C., Rapp M. Haueis M.: Curio C.: Landmark based radar slam using graph optimization. Intelligent Transportation Systems (ITSC). IEEE, 2016 <br>
-[19] Thrun S., Burgard W., Fox D.: A real-time algorithm for mobile robot mapping with applications to multi-robot and 3D mapping. International Conference on Robotics and Automation. IEEE, 2000 <br>
-[20] Smets P., Kennes R.: The transferable belief model. Artificial Inteligence (66), No. 2. Elsevier, 1994. <br>
-[21] Mendes E., Koch P., Lacroix S.: ICP-based pose-graph SLAM. International Symposium on Safety, Security, and Rescue Robotics (SSRR). IEEE, 2016. <br> 
-[22] Besl P. J., McKay H. D.: A method for registration of 3-D shapes,. IEEE PAMI (14), nr 2. IEEE, 1992 <br>
-[23] Datta A.: Google releases SLAM tool Cartographer to open source community. Geospatial World, 2016.https://www.geospatialworld.net/blogs/google-open-sources-slam-tool-cartographer   <br> 
-[24] Nuchter A., Bleier M., Schauer J., Janotta P.: Impoving Google’s Cartographer 3D Mapping by Continuous-Time SLAM. https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLII-2-W3/543/2017/isprs-archives-XLII-2-W3-543-2017.pdf    <br> 
-[25] Zhang J., Singh S.: LOAM: Lidar Odometry and Mapping in Real-time. Conference: Robotics: Science and Systems Conference. 2014.   <br> 
-[26] https://lig-membres.imag.fr/aycard/html/Publications/2012/Azeem12.pdf   <br> 
-[27] Buehler,M.;Iagnemma,K.;Singh,S. TheDARPAUrbanChallenge: AutonomousVehiclesinCityTrafﬁc;Springer: Berlin, Germany, 2009; Volume 56.   <br> 
-[28] Olsson M.: Behavior Trees for decision-making in Autonomous Driving. 2016. 
+[20] Shuster F., Keller C., Rapp M. Haueis M.: Curio C.: Landmark based radar slam using graph optimization. Intelligent Transportation Systems (ITSC). IEEE, 2016 <br>
+[21] Shuster F., Keller C., Rapp M. Haueis M.: Curio C.: Landmark based radar slam using graph optimization. Intelligent Transportation Systems (ITSC). IEEE, 2016 <br>
+[22] Thrun S., Burgard W., Fox D.: A real-time algorithm for mobile robot mapping with applications to multi-robot and 3D mapping. International Conference on Robotics and Automation. IEEE, 2000 <br>
+[23] Smets P., Kennes R.: The transferable belief model. Artificial Inteligence (66), No. 2. Elsevier, 1994. <br>
+[24] Mendes E., Koch P., Lacroix S.: ICP-based pose-graph SLAM. International Symposium on Safety, Security, and Rescue Robotics (SSRR). IEEE, 2016. <br> 
+[25] Besl P. J., McKay H. D.: A method for registration of 3-D shapes,. IEEE PAMI (14), nr 2. IEEE, 1992 <br>
+[26] Datta A.: Google releases SLAM tool Cartographer to open source community. Geospatial World, 2016.https://www.geospatialworld.net/blogs/google-open-sources-slam-tool-cartographer   <br> 
+[27] Nuchter A., Bleier M., Schauer J., Janotta P.: Impoving Google’s Cartographer 3D Mapping by Continuous-Time SLAM. https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLII-2-W3/543/2017/isprs-archives-XLII-2-W3-543-2017.pdf    <br> 
+[28] Zhang J., Singh S.: LOAM: Lidar Odometry and Mapping in Real-time. Conference: Robotics: Science and Systems Conference. 2014.   <br> 
+[29] https://lig-membres.imag.fr/aycard/html/Publications/2012/Azeem12.pdf   <br> 
+[30] Buehler,M.;Iagnemma,K.;Singh,S. TheDARPAUrbanChallenge: AutonomousVehiclesinCityTrafﬁc;Springer: Berlin, Germany, 2009; Volume 56.   <br> 
+[31] Olsson M.: Behavior Trees for decision-making in Autonomous Driving. 2016. 
 http://www.diva-portal.org/smash/get/diva2:907048/FULLTEXT01.pdf   <br> 
-[29] Hu M., Liao Y., Wang W.: Decision Tree-Based Maneuver Prediction for Driver Rear-
+[32] Hu M., Liao Y., Wang W.: Decision Tree-Based Maneuver Prediction for Driver Rear-
 End Risk-Avoidance Behaviors in Cut-In Scenarios. Journal of Advanced 
 Transportation. 2017.   <br> 
-[30] Claussmann L., Carvalho A., Schildbach G.: A path planner for autonomous driving on 
+[33] Claussmann L., Carvalho A., Schildbach G.: A path planner for autonomous driving on 
 highways using a human mimicry approach with binary decision diagrams. European 
 Control Conference. 2015.   <br> 
-[31] Ulbrich S., Mauerer M.: Probabilistic Online POMDP Decision Making for Lane 
+[34] Ulbrich S., Mauerer M.: Probabilistic Online POMDP Decision Making for Lane 
 Changes in Fully Automated Driving. 16th International IEEE Conference on 
 Intelligent Transportation Systems (ITSC 2013). IEEE, 2013.   <br> 
-[32] Zhang J., Liao Y., Wang S., Han J.: Study on Driving Decision-Making Mechanism of 
+[35] Zhang J., Liao Y., Wang S., Han J.: Study on Driving Decision-Making Mechanism of 
 Autonomous Vehicle Based on an Optimized Support Vector Machine Regression. 
 Applied Sciences. 2017.   <br> 
-[33] Mueller M. A.: Reinforcement Learning: MDP Applied to Autonomous Navigation. 
+[36] Mueller M. A.: Reinforcement Learning: MDP Applied to Autonomous Navigation. 
 2017. http://aircconline.com/mlaij/V4N4/4417mlaij01.pdf   <br> 
-[34] Legrand N.: Deep Reinforcement Learning for Autonomous Vehicle Control among 
+[37] Legrand N.: Deep Reinforcement Learning for Autonomous Vehicle Control among 
 Human Drivers. 2017. https://ai.vub.ac.be/sites/default/files/thesis_legrand.pdf   <br> 
 Figure 1 : https://medium.com/deep-learning-turkiye/otonom-araclardaki-derin-ogrenme-mantigi-nasil-calisir-9f0fb59ba0a5<br>
 Figure 2 : https://www.synopsys.com/automotive/what-is-autonomous-car.html<br>
