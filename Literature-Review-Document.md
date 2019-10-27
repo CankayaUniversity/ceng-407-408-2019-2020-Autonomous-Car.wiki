@@ -85,7 +85,7 @@ This is a summary of the history of autonomous vehicles from past to present. Di
 [14] Cargegie Mellon University: Tartan Racing Technology. http://www.cs.cmu.edu/~tartanrace/tech.html [Retrieved: 30.08.2018].<br>
 [15] Tregaskis S.: The first generation of self-driving cars – in pictures. 2014. https://www.theguardian.com/technology/gallery/2014/may/29/first-generation-self-driving-cars-google-in-pictures. 
 
-**FİGURE**<br>
+**FIGURE**<br>
 Fıgure 1: https://medium.com/deep-learning-turkiye/otonom-araclardaki-derin-ogrenme-mantigi-nasil-calisir-9f0fb59ba0a5<br>
 Figure 2: https://www.bmw.com/en/automotive-life/autonomous-driving.html<br>
 Figure 3: https://www.engineering.com/DesignerEdge/DesignerEdgeArticles/ArticleID/12665/T<br>
