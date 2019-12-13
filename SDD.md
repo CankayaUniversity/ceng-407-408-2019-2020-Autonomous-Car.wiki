@@ -1,6 +1,6 @@
 # Autonomous Car Software Design Description Report (SDD)
 
-| Büşra Nur BAHADIR, Zehra KASAP <br> Department of Computer Engineering, Cankaya University Nov 16, 2019 |
+| Büşra Nur BAHADIR, Zehra KASAP <br> Department of Computer Engineering, Cankaya University Dec 7, 2019 |
 | --- |
 ## Table of contents <br />
 * [1. Introduction](#1-introduction)
