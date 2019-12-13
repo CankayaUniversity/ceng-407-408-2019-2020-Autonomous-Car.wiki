@@ -3,6 +3,29 @@
 
 You can read all the documentation and follow the preparation process of our project here.
 
+## This wiki page includes:
+***
+* [Project Web Page](https://acp317315180.wordpress.com/)
+* [LR](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/Literature-Review-(-LR-))
+* [SRS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/SRS)
+* [Work Plan](https://docs.google.com/spreadsheets/d/1Za5AQUJZUkYf5-GNerzHHDm7rZ8OP8GZAq1TKSqleaE/edit#gid=0)
+* [SDD](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/SDD)
+## Team Members <br />
+
+**Büşra Nur Bahadır**<br>
+c1511006@student.cankaya.edu.tr 
+
+**Zehra Kasap**<br>
+c1611678@student.cankaya.edu.tr
+
+***
+**Advisor** <br>
+[Dr. Instructor Roya CHOUPANI](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorRoyaCHOUPANI.html)
+
+**Co-Advisor** <br>
+[Dr. Instructor Gül TOKDEMİR](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorG%C3%BClTOKDEM%C4%B0R.html)
+***
+
 ## **About The Project**
 ***
 ###  What is our scope of the project?
@@ -22,26 +45,4 @@ Current autonomous cars already have the first four of these features. We will a
 
 To be able to success on this project our car at least needs to follow the lane, not hit objects on the road and let the emergency vehicle pass by changing lanes. Other features may change according to the possibilities of the simulator.
 
-## This wiki page includes:
-***
-* [Project Web Page](https://acp317315180.wordpress.com/)
-* [LR](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/Literature-Review-(-LR-))
-* [SRS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/SRS)
-* [Work Plan](https://docs.google.com/spreadsheets/d/1Za5AQUJZUkYf5-GNerzHHDm7rZ8OP8GZAq1TKSqleaE/edit#gid=0)
 
-
-## Team Members <br />
-
-**Büşra Nur Bahadır**<br>
-c1511006@student.cankaya.edu.tr 
-
-**Zehra Kasap**<br>
-c1611678@student.cankaya.edu.tr
-
-***
-**Advisor** <br>
-[Dr. Instructor Roya CHOUPANI](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorRoyaCHOUPANI.html)
-
-**Co-Advisor** <br>
-[Dr. Instructor Gül TOKDEMİR](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorG%C3%BClTOKDEM%C4%B0R.html)
-***
