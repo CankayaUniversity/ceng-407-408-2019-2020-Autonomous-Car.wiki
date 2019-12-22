@@ -5,17 +5,17 @@
 ## Table of contents <br />
 * [1. Introduction](#1-introduction)
   * [1.1. Purpose](#11-purpose)
-  * [1.2. Project Scope](#13-project-scope)
-  * [1.3. Definitions, acronyms, and abbreviations (Glossary / Terminology)](#14-definitions-acronyms-and-abbreviations-glossary--terminology)
+  * [1.2. Project Scope](#12-project-scope)
+  * [1.3. Definitions, acronyms, and abbreviations (Glossary / Terminology)](#13-definitions-acronyms-and-abbreviations-glossary--terminology)
   * [1.4. Overview of the Document](#14-overview-of-the-document)
   * [1.5. Motivation](#15-motivation)
 * [2. Architecture Design](#2-architecture-design)
-  * [2.1 Description of Problem](#21-description-of-problem)
-  * [2.2 Technologies Used](#22-technologies-used)
-  * [2.3. Architecture Design of AutoCar ](23-architecture-design-of-autocar) 
+  * [2.1. Description of Problem](#21-description-of-problem)
+  * [2.2. Technologies Used](#22-technologies-used)
+  * [2.3. Architecture Design of AutoCar ](#23-architecture-design-of-autocar) 
 * [3. Environment](#3-environment)
   * [ 3.1. Modelling Environment ](#31-modelling-environment)
-* [4. References](#5-references)
+* [4. References](#4-references)
 
 <br>
 
@@ -112,7 +112,7 @@ Figure 2 shows activity flows in our program. User gives order to system by voic
 <br><br/>
 
 <p align="center">
-  <img width="600" height="400" src="https://user-images.githubusercontent.com/47923320/70393039-1c432380-19f7-11ea-999d-a72a7585576b.jpg"><br>
+  <img width="600" height="400" src="https://user-images.githubusercontent.com/47923320/71325665-f6db0d00-2500-11ea-88bd-871989372373.jpg"><br>
 Figure 3 Class Diagram of our project. </br>
 </p>
 <br></br>
