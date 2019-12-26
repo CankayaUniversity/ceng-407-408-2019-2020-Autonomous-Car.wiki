@@ -112,7 +112,7 @@ Figure 2 shows activity flows in our program. User gives order to system by voic
 <br><br/>
 
 <p align="center">
-  <img width="600" height="400" src="https://user-images.githubusercontent.com/47923320/70393039-1c432380-19f7-11ea-999d-a72a7585576b.jpg"><br>
+  <img width="600" height="400" src="https://user-images.githubusercontent.com/47923320/71491722-70e1fd80-2843-11ea-89e4-e28d2da96d0d.jpg"><br>
 Figure 3 Class Diagram of our project. </br>
 </p>
 <br></br>
