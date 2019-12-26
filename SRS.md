@@ -222,7 +222,6 @@ Figure 1 Use Case Diagram of our project. </br>
 | Flashing Yellow | The traffic signal in front of the car has a flashing yellow light. |
 | Unusual Traffic Light | The traffic signal in front of the car not working correctly (no lights on, all lights on etc.). |
 | Traffic Signs  | When there is a Traffic Sign in front of the car. |
-| Record Video | Records video of the road. |
 | Stop System  | User turns off the system. |
 
 ***
