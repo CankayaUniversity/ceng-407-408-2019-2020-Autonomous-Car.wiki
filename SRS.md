@@ -42,10 +42,10 @@ The autopilot drive of autonomous vehicles starts briefly with the ultrasonic se
 
 ## 1.1. Purpose
 
-We aimed to add emergency vehicle priority awareness feature to autonomous cars. In our project, we plan to use Artificial Intelligence, Machine Learning, Image Processing, video coding methods and test the results in simulation environment. The Autonomous Vehicle Drive Simulator that we will use need to provide us to simulate sensors such as LIDAR, GPS, radar and gives potential sensor outputs, with these outputs and by trying out possible traffic scenarios we will improve the software that we will make.
+We aimed to add emergency vehicle priority awareness feature to autonomous cars. In our project, we plan to use Artificial Intelligence, Machine Learning, Image Processing methods and test the results in simulation environment. The Autonomous Vehicle Drive Simulator that we will use need to provide us to simulate sensors such as LIDAR, GPS, radar and gives potential sensor outputs, with these outputs and by trying out possible traffic scenarios we will improve the software that we will make.
  <br></br>
 
-When an emergency vehicle approaches, with audio sensors the vehicle will recognise sirens and with light sensor it will check if emergency vehicle is behind of the car and not on the opposite side of the road, then will switch to an available line to clear emergency vehicle's way. This feature not only emptying based on one lane rule because emergency vehicle can approach from left lane, try to make an emergency corridor or can use shoulder of the road.  <br></br>
+When an emergency vehicle approaches, with audio sensors the vehicle will recognise sirens and with back camera and sensors it will check if emergency vehicle is behind of the car and not on the opposite side of the road, then will switch to an available line to clear emergency vehicle's way. This feature not only emptying based on one lane rule because emergency vehicle can approach from left lane, try to make an emergency corridor or can use shoulder of the road.  <br></br>
 
 ## 1.2. Intended Audience and Reading Suggestions
 
@@ -73,7 +73,6 @@ To be able to success on this project our car at least needs to follow the lane,
 | Terminology  | Definition |
 | ------------- | ------------- |
 | User  | A person who interacts with the system.  |
-| Driver  | A user who operates some basic functions of the vehicle utilizing this system. |
 | SRS  | The report that provides an overview of all system components.  |
 | Autonomous Driving | A control mode which a vehicle doesn't need a driver attention.  |
 | Emergency Vehicle  | An emergency vehicle is any vehicle that is designated and authorized to respond to an emergency in a life-threatening situation [1].  |
@@ -98,7 +97,7 @@ This section will explain the aspects of the Self Driving Car system and require
 
 **Digital Maps:** The process in which data collection is compiled and formatted in a virtual image. <br></br>
 
-**Adaptive Cruise Control:** Tracks distances to adjacent vehicles on the same lane. Detects objects in front of a vehicle at risk of emergency collision, usually helping the driver brake. <br></br>
+**Adaptive Cruise Control:** Tracks distances to adjacent vehicles on the same lane. Detects objects in front of a vehicle at risk of emergency collision. <br></br>
 
 **Lane Assist:** Tracks the position of the vehicle in the lane. <br></br>
 
@@ -114,7 +113,7 @@ This section will explain the aspects of the Self Driving Car system and require
 
 **Vehicle Detection and Tracking:** The system performs vehicle detection and tracking events. It adjusts the speed and position according to the behaviour of the vehicles around it during highway driving. Sudden braking performs events such as lane change. Keeps track distance always constant with a vehicle in front. <br></br>
 
-**Apply Braking:** When a pedestrian step in front of the vehicle and a collision is possible, a signal is sent to the driver to begin deceleration. When the obstacles, pedestrians, and vehicles on the road are lifted, the vehicle accelerates to regain its speed. <br></br>
+**Apply Braking:** When a pedestrian step in front of the vehicle and a collision is possible, sudden braking has been performed. When the obstacles, pedestrians, and vehicles on the road are lifted, the vehicle accelerates to regain its speed. <br></br>
 
 **Road Planning:** This project aims to is to create a road planner that can create safe trajectories for the vehicle to follow. On the highway track, there are other vehicles, all at different speeds. The car transmits its position along with sensor fusion data that estimates the position of all vehicles on the same side of the road. <br></br>
 
@@ -122,10 +121,10 @@ This section will explain the aspects of the Self Driving Car system and require
 
 ## 2.3. User Classes and Characteristics
 
-This section covers all user characteristics and expectations relating to the driver of the system.
-The user in the context of this project would be considered the driver of the vehicle and works under certain assumptions about the driver utilizing the system.  These assumptions include that the driver has a valid license to operate a motorized vehicle, and that they can interact with the system, through driving, and by either the visual light, warning sound. This would fall under the assumption that the driver follows all laws and regulations for driving. In the event of a conflict with other systems in the vehicle, the driver has the control to disable the system. <br></br>
+This section covers all user characteristics and expectations relating to the user of the system.
+The user in the context of this project would be considered works under certain assumptions. These assumptions include that the user can interact with the system, through driving, and by either the visual light, warning sound. In the event of a conflict with other systems in the vehicle, the user has the control to disable the system. <br></br>
 
-However, the vehicles that will be equipped in the system used in our project will be autonomous. Therefore, the driver interaction with the system is expected to be minimal. We assume that the driver has little or no knowledge of the system. <br></br>
+The vehicles that will be equipped in the system used in our project will be autonomous. Therefore, the user interaction with the system is expected to be minimal. We assume that the user has little or no knowledge of the system. <br></br>
 
 ## 2.4. Operating Environment
 
@@ -143,10 +142,10 @@ The software being developed will be tested on Webots which is an open source an
 
 This section covers the constraints for the system, which also includes descriptions of safety-critical properties for the system. <br></br>
 
-The system is designed to help the driver operate the vehicle, and the system should always be operating correctly. There are some situations where the system requires restraint.
-In the absence of lane markings (an unmarked lane, dirt road, bad weather, etc.), the system becomes ineffective and must give the driver an audible or visual warning. This will continue until road conditions with clearly defined lane markings are met. <br></br>
+The system is designed to help the user operate the vehicle, and the system should always be operating correctly. There are some situations where the system requires restraint.
+In the absence of lane markings (an unmarked lane, dirt road, bad weather, etc.), the system becomes ineffective and must give the user an audible or visual warning. This will continue until road conditions with clearly defined lane markings are met. <br></br>
 
-If there is a problem with the cameras used to detect these strips, the system will not work again. This could also be a malfunction of cameras and sound sensors that see priority vehicles. In this case, the system switches itself off again and should display a warning to the driver again. This problem is valid until the camera or sound sensors are repaired.
+If there is a problem with the cameras used to detect these strips, the system will not work again. This could also be a malfunction of cameras and sound sensors that see priority vehicles. In this case, the system switches itself off again and should display a warning to the user again. This problem is valid until the camera or sound sensors are repaired.
 Sensors will still be used to obtain distance information. The sensor data will be used with the camera for objects around the vehicle. It requires stable and fast internet connection when locating objects around. Otherwise it cannot communicate quickly with other tools. <br></br>
 
 The system must be configured to respond to commands in 500 msec. If there is an obstacle on the road during driving, the response time and brake release time must always be the same to achieve the desired deceleration. In all scenarios, the vehicle speed must be constant. <br></br>
@@ -200,7 +199,7 @@ This part of the report includes functional requirements of the project. <br></b
 ### 3.2.1. Use Cases
 
 <p align="center">
-  <img width="1900" height="1000" src="https://user-images.githubusercontent.com/47923320/68541380-ade75300-03af-11ea-9d23-1b3313ba8cfe.jpg"><br>
+  <img width="1900" height="1000" src="https://user-images.githubusercontent.com/47923320/71472465-3301bc80-27e4-11ea-8ff6-1a465798d2d3.jpg"><br>
 Figure 1 Use Case Diagram of our project. </br>
 </p>
 <br></br>
@@ -297,7 +296,7 @@ It changes the speed of the motor based on user's order or responds comes from D
 Displays alert on the dash board and takes necessarily actions when an Emergency Vehicle approaches or moves away.
 <br></br>
 **Functional Response** <br></br>
-When an emergency vehicle approaches, with audio sensors the vehicle will recognise sirens and with light sensor it will check if emergency vehicle is behind of the car and not on the opposite side of the road, then will switch to an available line to clear emergency vehicle's way. This module not only emptying based on one lane rule because emergency vehicle can approach from left lane, try to make an emergency corridor or can use shoulder of the road. 
+When an emergency vehicle approaches, with audio sensors the vehicle will recognise sirens and with cameras and sensors it will check if emergency vehicle is behind of the car and not on the opposite side of the road, then will switch to an available line to clear emergency vehicle's way. This module not only emptying based on one lane rule because emergency vehicle can approach from left lane, try to make an emergency corridor or can use shoulder of the road. 
 <br></br>
 ***
 **3.2.1.10. Scenario: Solid Red** <br></br>
@@ -356,15 +355,7 @@ When there is a Traffic Sign in front of the car.
 The computer vision data is sent to the machine learning model for classification. The model classifies the sign and acts based on it.
 <br></br>
 ***
-**3.2.1.17. Scenario: Record Video** <br></br>
-**Description** <br></br>
-Records video of the road. 
-<br></br>
-**Functional Response** <br></br>
-When system turns on the vehicle starts to records video of the roads on the destination.
-<br></br>
-***
-**3.2.1.18. Scenario: Stop System** <br></br>
+**3.2.1.17. Scenario: Stop System** <br></br>
 **Description** <br></br>
 Turns off the system.
 <br></br>
@@ -393,7 +384,7 @@ This part includes non-functional requirements of the project.
 | **Harm Protection**  | The autonomous car system needs to avoid accidents and shall not injure passengers.  |
 | **Hazard Protection**  | The autonomous car system shall not start moving when its doors are still open. And notify user when safety belt has not worn.  |
 | **Safety Error Identification**  | The vehicle needs to identify the system errors.  |
-| **Safety Error Reporting**  | The system needs to notify driver in the dangerous situation and let the driver take vehicle’s control when system not working well.  |
+| **Safety Error Reporting**  | The system needs to notify user in the dangerous situation and let the user take vehicle’s control when system not working well.  |
 | **Ethical Considerations**  | The system needs to take ethical decisions in case of emergency.  |
 | **Detection and Response**  | The vehicle needs to follow the traffic rules, detects and responds to objects in its environment.  |
 
