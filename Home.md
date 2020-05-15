@@ -35,11 +35,11 @@ On this project we aimed to add emergency vehicle priority awareness feature to 
 
 Our system will include:
 
-* Lane detecting and following
-* Object recognition and auto brake
-* Virtual drive assistant
-* Route Planning
-* Emergency vehicle priority awareness
+* [x] Lane detecting and following
+* [x] Object recognition and auto brake
+* [x] Virtual drive assistant
+* [ ]  ̷R̷o̷u̷t̷e̷ ̷P̷l̷a̷n̷n̷i̷n̷g̷
+* [x] Emergency vehicle priority awareness
 
 Current autonomous cars already have the first four of these features. We will add fifth one as a new feature to autonomous cars.
 
