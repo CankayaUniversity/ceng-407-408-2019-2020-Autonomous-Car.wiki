@@ -5,6 +5,8 @@ You can read all the documentation and follow the preparation process of our pro
 
 ## This wiki page includes:
 ***
+* [Youtube Video](https://www.youtube.com/watch?v=yc5FXZfuQuo) <br>
+* [Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/blob/master/Autonomous_Car_Project_Poster.pdf)
 * [Project Web Page](https://acp317315180.wordpress.com/)
 * [LR](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/Literature-Review-(-LR-))
 * [SRS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Autonomous-Car/wiki/SRS)
